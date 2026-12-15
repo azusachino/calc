@@ -9,6 +9,7 @@ exclude-newer-span = "P7D"
 [manifest]
 members = [
     "calc-llm",
+    "deep-learning-3b1b",
     "langchain-lab",
 ]
 
@@ -267,6 +268,21 @@ nvrtc = [
 ]
 nvtx = [
     { name = "nvidia-nvtx", marker = "platform_machine == 'aarch64' or platform_machine == 'x86_64'" },
+]
+
+[[package]]
+name = "deep-learning-3b1b"
+version = "0.1.0"
+source = { editable = "packages/deep-learning-3b1b" }
+dependencies = [
+    { name = "numpy" },
+    { name = "torch" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "numpy", specifier = ">=1.26" },
+    { name = "torch", specifier = ">=2.6" },
 ]
 
 [[package]]
