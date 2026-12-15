@@ -20,6 +20,8 @@ The classic network from Chapters 1–4 takes a flattened 28×28 grayscale digit
 | Ch. 3–4 — Backpropagation & calculus | Chain rule through `delta^(L)` and `delta^(l)` | `MLP.backward` |
 | Verification | Exact gradient match against PyTorch autograd (`float64`) | `verify_gradients_with_torch` |
 
+Still working through Chapters 1–2? Read [`docs/ch01-02-study-notes.md`](docs/ch01-02-study-notes.md) — a slow, code-tied walkthrough of the network and gradient descent with hands-on experiments.
+
 ## Quick start
 
 Sync the workspace from `vendor/calc/`:
